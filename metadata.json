@@ -1,0 +1,6 @@
+{
+  "name": "Shakti AI Operations",
+  "description": "Army Health Workflow console and tactical operations task manager for Team Falcon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

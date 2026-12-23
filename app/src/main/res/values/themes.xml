@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.ShaktiAIOps" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#172a3a</item>
+        <item name="android:navigationBarColor">#f4f1ea</item>
+    </style>
+</resources>
